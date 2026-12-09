@@ -19,7 +19,6 @@ This repository serves as a practical learning resource and documentation of Dee
 - Matplotlib
 - Scikit-learn
 
-## Datesets
 
 ## Datasets
 
