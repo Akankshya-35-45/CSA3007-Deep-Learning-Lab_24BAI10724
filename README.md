@@ -19,6 +19,22 @@ This repository serves as a practical learning resource and documentation of Dee
 - Matplotlib
 - Scikit-learn
 
+## Datesets
+
+## Datasets
+
+The following datasets are used in the first five experiments:
+
+| Experiment | Dataset | Kaggle Link |
+|---|---|---|
+| 1 | MNIST Handwritten Digits | [View Dataset](https://www.kaggle.com/datasets/hojjatk/mnist-dataset) |
+| 2 | SMS Spam Collection | [View Dataset](https://www.kaggle.com/datasets/uciml/sms-spam-collection-dataset) |
+| 3 | California Housing Prices | [View Dataset](https://www.kaggle.com/datasets/camnugent/california-housing-prices) |
+| 4 | Iris Species | [View Dataset](https://www.kaggle.com/datasets/uciml/iris) |
+| 5 | Breast Cancer Wisconsin (Diagnostic) | [View Dataset](https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data) |
+
+All datasets are obtained from Kaggle and used for educational and experimental purposes.
+
 ## Learning Outcomes
 
 - Understand the fundamentals of Artificial Neural Networks.
